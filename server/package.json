@@ -1,0 +1,13 @@
+{
+  "name": "weather-json-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "json-server + json-server-auth: користувачі (register/login, JWT) і улюблені міста",
+  "scripts": {
+    "start": "json-server-auth db.json -r routes.json --port 3030"
+  },
+  "dependencies": {
+    "json-server": "0.17.4",
+    "json-server-auth": "2.1.0"
+  }
+}

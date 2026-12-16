@@ -1,0 +1,4 @@
+{
+  "OWM_KEY": "ваш_ключ_openweathermap",
+  "JSON_SERVER_URL": "http://localhost:3030"
+}
